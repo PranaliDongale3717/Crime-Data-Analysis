@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crime Map</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Crime Zones in India</h1>
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="crime.html">Crime Map</a></li>
+<li><a href="details.html">Crime Details</a></li>
+</ul>
+</nav>
+</header>
+<section class="map-container">
+<h2>Crime Zones Map of India</h2>
+<p>Click on the city areas to get details about their crime zones.</p>
+<!-- Embed the Tableau Map -->
+<div class="tableau-container">
+<div class='tableauPlaceholder' id='viz1741978744561' style='position: relative'>
+<noscript>
+<a href='#'>
+<img alt='Crime Map of India'
+src='https://public.tableau.com/static/images/in/indiamap_17419783793700/Sheet1/1_rss.png' style='border:
+none' />
+</a>
+</noscript>
+<object class='tableauViz' style='display:none;'>
+<param name='host_url' value='https://public.tableau.com/' />
+<param name='embed_code_version' value='3' />
+<param name='name' value='indiamap_17419783793700/Sheet1' />
+<param name='tabs' value='no' />
+<param name='toolbar' value='yes' />
+</object>
+</div>
+</div>
+<!-- Map with clickable areas -->
+<img src="images/india_map.png" alt="India Map with Crime Zones" id="india-map" usemap="#india-map"
+/>
+<map name="india-map">
+<!-- Define clickable regions that will link to the details page with the state parameter -->
+<area shape="rect" coords="100,100,200,200" alt="Mumbai" href="details.html?state=mumbai" class="city
+red-zone" />
+<area shape="rect" coords="250,200,350,300" alt="Delhi" href="details.html?state=delhi" class="city
+green-zone" />
+<!-- Add more areas for other cities -->
+</map>
+</section>
+<footer>
+<p>&copy; 2025 Crime Zones in India</p>
+</footer>
+<script type='text/javascript'>
+var divElement = document.getElementById('viz1741978744561');
+var vizElement = divElement.getElementsByTagName('object')[0];
+vizElement.style.width = '100%';
+vizElement.style.height = (divElement.offsetWidth * 0.75) + 'px';
+var scriptElement = document.createElement('script');
+scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+vizElement.parentNode.insertBefore(scriptElement, vizElement);
+</script>
+</body>
+</html>
